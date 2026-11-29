@@ -1,13 +1,16 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="design/logo/logo-dark.svg">
-    <img src="design/logo/logo.svg" alt="Chrome Recorder" height="56">
+    <img src="design/logo/logo.svg" alt="TrueFrame" height="56">
   </picture>
 </h1>
 
-[![CI](https://github.com/push-based/chrome-recorder/actions/workflows/ci.yml/badge.svg)](https://github.com/push-based/chrome-recorder/actions/workflows/ci.yml)
+[![CI](https://github.com/push-based/trueframe/actions/workflows/ci.yml/badge.svg)](https://github.com/push-based/trueframe/actions/workflows/ci.yml)
 
-A Chrome extension that records your screen from a side panel, in two ways:
+**TrueFrame Screen Recorder** is a Chrome extension that records the frames a
+tab really rendered, at up to 120 fps. Chrome encodes the video outside the
+page, so recording barely touches what you record. It runs from a side panel
+and records in two ways:
 
 - **This tab**: Chrome's new native tab recorder, `Page.startScreenRecording`
   (Chrome 153+). Frames come straight from the tab's compositor and Chrome
@@ -17,11 +20,11 @@ A Chrome extension that records your screen from a side panel, in two ways:
   screen, another app's window or a tab), recorded with `getDisplayMedia` and
   `MediaRecorder` as H.264 MP4, or WebM where MP4 isn't available.
 
-Recordings are saved to `Downloads/chrome-recorder/` and listed in the panel
+Recordings are saved to `Downloads/trueframe/` and listed in the panel
 with a preview.
 
 <p align="center">
-  <img src="docs/screenshots/sidepanel.png" alt="The Chrome Recorder side panel with This tab selected, 60 fps at 1080p, and a two-second AV1 MP4 recording in the list" width="400">
+  <img src="docs/screenshots/sidepanel.png" alt="The TrueFrame side panel with This tab selected, 60 fps at 1080p, and a two-second AV1 MP4 recording in the list" width="400">
 </p>
 
 The native recording uses the same CDP calls as Paul Irish's
@@ -36,7 +39,7 @@ from Puppeteer or Playwright; this extension runs them through
 2. Click the toolbar icon to open the side panel.
 3. Pick a source, frame rate, maximum size and whether to record audio, then
    **Start recording**.
-4. **Stop recording**. The file lands in `Downloads/chrome-recorder/`.
+4. **Stop recording**. The file lands in `Downloads/trueframe/`.
 
 ### Good to know
 

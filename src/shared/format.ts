@@ -94,14 +94,14 @@ export function formatBytes(bytes: number): string {
 
 /**
  * Download path, relative to the user's download folder, for example
- * `chrome-recorder/recording-2026-11-19-120311-tab.mp4`.
+ * `trueframe/recording-2026-11-19-120311-tab.mp4`.
  */
 export function recordingFileName(mode: CaptureMode, date: Date, extension: string): string {
   const pad = (value: number) => String(value).padStart(2, '0');
   const day = `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
   const time = `${pad(date.getHours())}${pad(date.getMinutes())}${pad(date.getSeconds())}`;
 
-  return `chrome-recorder/recording-${day}-${time}-${mode}.${extension}`;
+  return `trueframe/recording-${day}-${time}-${mode}.${extension}`;
 }
 
 /** Major Chrome version from a user agent string, or 0 if there is none. */

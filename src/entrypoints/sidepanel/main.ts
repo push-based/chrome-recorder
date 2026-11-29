@@ -33,7 +33,7 @@ interface Recording {
   downloadId: number | undefined;
 }
 
-const SETTINGS_KEY = 'chrome-recorder:settings';
+const SETTINGS_KEY = 'trueframe:settings';
 
 const HINTS: Record<CaptureMode, string> = {
   tab:
