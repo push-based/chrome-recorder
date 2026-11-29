@@ -67,11 +67,11 @@ describe('formatBytes', () => {
 });
 
 describe('recordingFileName', () => {
-  it('builds a sortable path in the chrome-recorder folder', () => {
+  it('builds a sortable path in the trueframe folder', () => {
     const date = new Date(2026, 10, 19, 9, 3, 7);
 
     expect(recordingFileName('tab', date, 'mp4')).toBe(
-      'chrome-recorder/recording-2026-11-19-090307-tab.mp4',
+      'trueframe/recording-2026-11-19-090307-tab.mp4',
     );
   });
 });

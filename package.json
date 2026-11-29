@@ -1,5 +1,5 @@
 {
-  "name": "chrome-recorder",
+  "name": "trueframe",
   "version": "0.1.0",
   "private": true,
   "description": "Chrome extension that records the current tab with Chrome's native AV1 recorder (Page.startScreenRecording), or any screen or window, from a side panel",
@@ -13,9 +13,9 @@
     "side-panel",
     "tab-recording"
   ],
-  "homepage": "https://github.com/push-based/chrome-recorder#readme",
+  "homepage": "https://github.com/push-based/trueframe#readme",
   "bugs": {
-    "url": "https://github.com/push-based/chrome-recorder/issues"
+    "url": "https://github.com/push-based/trueframe/issues"
   },
   "license": "Apache-2.0",
   "author": {
@@ -24,7 +24,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/push-based/chrome-recorder.git"
+    "url": "git+https://github.com/push-based/trueframe.git"
   },
   "type": "module",
   "scripts": {

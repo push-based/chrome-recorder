@@ -1,10 +1,10 @@
-# Chrome Recorder privacy policy
+# TrueFrame Screen Recorder privacy policy
 
-_Last updated: 19 November 2026_
+_Last updated: 29 November 2026_
 
-Chrome Recorder is a Chrome extension by PushBased that records a browser tab,
-a window or a screen to a video file. This policy covers the extension and the
-data it handles.
+TrueFrame Screen Recorder is a Chrome extension by PushBased that records a
+browser tab, a window or a screen to a video file. This policy covers the
+extension and the data it handles.
 
 ## What it handles
 
@@ -23,7 +23,7 @@ audio) in the extension's own local storage.
 ## Where it goes
 
 Nowhere outside your computer. Each recording is saved with Chrome's downloads
-feature to the `chrome-recorder` folder in your downloads folder, and a preview
+feature to the `trueframe` folder in your downloads folder, and a preview
 is kept in the side panel's memory until the panel closes. The extension makes
 no network requests, has no accounts, and uses no analytics or tracking.
 
@@ -43,4 +43,4 @@ with a new date at the top.
 
 Questions about this policy: [team@push-based.io](mailto:team@push-based.io).
 The source code is at
-[github.com/push-based/chrome-recorder](https://github.com/push-based/chrome-recorder).
+[github.com/push-based/trueframe](https://github.com/push-based/trueframe).
